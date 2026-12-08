@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Shreyansh 👋
 
-<!--
-**shadow190202/shadow190202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MCA student and full-stack developer building AI-powered web apps.
+I work with Next.js, PostgreSQL (pgvector), and the Gemini API.
 
-Here are some ideas to get you started:
+## What I'm working with
+- **Frontend/Backend:** Next.js, React, Node.js, FastAPI, Tailwind
+- **Data/DB:** PostgreSQL, pgvector, Drizzle ORM
+- **GenAI:** RAG, vector embeddings, semantic search, Gemini API
+- **Tools:** Docker, Python, Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- 🧠 **[DocuMind](https://github.com/shadow190202/DocuMind)**: AI document assistant using RAG and semantic search
+- 💸 **[Expenses Tracker](https://github.com/shadow190202/Expenses-Tracker)**: Next.js + Drizzle + Clerk, with Recharts analytics
+- 📊 **[Ola Dashboard](https://github.com/shadow190202/Ola-Dashboard)**: Power BI analysis of Bengaluru ride bookings
+- 🌐 **[Portfolio](https://github.com/shadow190202/portfolio)**: interactive developer portfolio
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/shreyansh-sahu-9503a0325)
